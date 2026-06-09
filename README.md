@@ -62,6 +62,24 @@ Click once to initialize the audio core, take the helm, and hold the line.
   achievements, lifetime records, and a **threat codex** whose lore unlocks
   as you destroy each enemy of the storm. Progress persists between sessions.
 
+## 🌐 Deploying (play it live)
+
+VOIDSTORM is a pure static site — no build step, no server code — so any
+static host serves it as-is:
+
+- **GitHub Pages** *(zero config — included)*: this repo ships a workflow
+  (`.github/workflows/deploy-pages.yml`) that smoke-tests and deploys on
+  every push. If the first run can't auto-enable Pages, flip it on once in
+  **Settings → Pages → Source: GitHub Actions**. Requires a public repo (or
+  a paid GitHub plan for private ones).
+- **Vercel**: [vercel.com/new](https://vercel.com/new) → import this repo →
+  Framework Preset **Other** → leave build command and output directory
+  empty → Deploy.
+- **Netlify / Cloudflare Pages**: connect the repo (no build command), or
+  drag-and-drop the folder.
+- **itch.io** *(best for reaching players)*: zip the project, upload, set
+  *"This file will be played in the browser"*.
+
 ## 🧪 Tests
 
 The game is verified by a headless simulation that stubs the browser, then
